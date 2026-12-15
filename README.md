@@ -214,10 +214,4 @@ Please add a license before distributing or reusing this repository. For an open
 For questions about the model or the associated publication, please contact:
 
 **Fuzhen Yin**  fyin@uccs.edu; 
-Assistant Professor | Geography & Environmental Studies | UCCS | Website | Google Scholar | [LinkedIn](https://www.linkedin.com/in/fuzhen-yin/) | [ORCID](https://orcid.org/0009-0003-4981-7345 )
-| 
-ORCID
-| 
-LinkedIn
-| 
-X
+Assistant Professor | Geography & Environmental Studies | UCCS | Website | [Google Scholar](https://scholar.google.com/citations?user=593xfDAAAAAJ&hl=en&oi=ao) | [LinkedIn](https://www.linkedin.com/in/fuzhen-yin/) | [ORCID](https://orcid.org/0009-0003-4981-7345 )
