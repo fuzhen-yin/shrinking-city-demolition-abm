@@ -1,4 +1,4 @@
-```markdown
+
 # Rethinking Demolition Plans to Fight Neighborhood Blight in Shrinking Cities
 
 This repository contains the NetLogo agent-based models and supporting spatial data associated with the following publication:
@@ -29,7 +29,6 @@ The animation below illustrates the agent-based simulation environment and model
 
 ## Repository Structure
 
-```text
 .
 ├── assets/
 │   └── 2024_Buffalo_abm.gif
