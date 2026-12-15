@@ -39,6 +39,7 @@ The animation below illustrates the agent-based simulation environment and model
 │   └── 20230425_mdl_v3.1_SIMULATION_2007_2013.nlogo
 └── README.md
 
+
 ## Files
 
 ### 1. Environmental and ground-truth data
@@ -203,11 +204,7 @@ https://doi.org/10.1016/j.cities.2024.105035
 
 ## License
 
-Please add a license before distributing or reusing this repository. For an open-source research model, common options include:
-
-- [MIT License](https://choosealicense.com/licenses/mit/) for permissive reuse;
 - [BSD 3-Clause License](https://choosealicense.com/licenses/bsd-3-clause/) for permissive reuse with attribution conditions; or
-- [GNU GPLv3](https://choosealicense.com/licenses/gpl-3.0/) if derivative works should also remain open source.
 
 ## Contact
 
