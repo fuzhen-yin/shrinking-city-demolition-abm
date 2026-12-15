@@ -38,7 +38,6 @@ The animation below illustrates the agent-based simulation environment and model
 │   ├── 20230425_final_v2.1_TEST_2011_2013.nlogo
 │   └── 20230425_mdl_v3.1_SIMULATION_2007_2013.nlogo
 └── README.md
-```
 
 ## Files
 
