@@ -213,13 +213,11 @@ Please add a license before distributing or reusing this repository. For an open
 
 For questions about the model or the associated publication, please contact:
 
-**Fuzhen Yin**  
-[Add your institutional email or professional website]
-```
-
-A few recommendations before publishing:
-
-- Add a `LICENSE` file after choosing a license.
-- Add a `CITATION.cff` file so GitHub can automatically display citation information.
-- Test the workflow by downloading the repository into a new folder and running each `.nlogo` file without changing any paths.
-- If you know the NetLogo version used to build the model, add it under **Requirements**.
+**Fuzhen Yin**  fyin@uccs.edu; 
+Assistant Professor | Geography & Environmental Studies | UCCS | Website | Google Scholar | [LinkedIn](https://www.linkedin.com/in/fuzhen-yin/) | [ORCID](https://orcid.org/0009-0003-4981-7345 )
+| 
+ORCID
+| 
+LinkedIn
+| 
+X
